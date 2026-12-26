@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">儿童电视时间</string>
+    <string name="monitoring">正在监控电视使用时间</string>
+    <string name="start_time">开始时间</string>
+    <string name="bedtime">睡觉时间</string>
+    <string name="daily_limit_title">每日最大观看时间</string>
+    <string name="continuous_limit_title">连续最长观看时间</string>
+    <string name="rest_duration_title">休息时长</string>
+    <string name="invalid_window">开始时间须早于同一天的睡觉时间</string>
+    <string name="window">每天可观看时段　%1$s – %2$s</string>
+    <string name="start_monitoring">开始监控</string>
+    <string name="before_start">还没到观看时间</string>
+    <string name="bedtime_title">到睡觉时间了</string>
+    <string name="daily_limit_reached">今天的观看时间已用完</string>
+    <string name="daily_usage">今天已观看 %1$s，明天再继续吧</string>
+    <string name="paused">已暂停 · 今日剩余 %1$s</string>
+    <string name="remaining">今日剩余 %1$s</string>
+    <string name="duration_minutes">%1$d分钟</string>
+    <string name="duration_hours">%1$d小时</string>
+    <string name="duration_hours_minutes">%1$d小时%2$d分钟</string>
+
+    <string name="light_title">看电视前，请先开灯</string>
+    <string name="light_hint">请确认房间里有充足的光线</string>
+    <string name="light_confirm">已经开灯了</string>
+    <string name="rest_title">该休息了，离开屏幕活动一下吧</string>
+    <string name="rest_done">休息结束</string>
+    <string name="resume">继续观看</string>
+    <string name="unlock_until_start">答题解锁至 %1$s</string>
+    <string name="early_access">已解锁至 %1$s</string>
+    <string name="unlock_with_math">答题解锁 5 分钟</string>
+    <string name="skip_rest">答题跳过本次休息</string>
+    <string name="temporary_access">临时解锁中</string>
+    <string name="question">x² − %1$dx + %2$d = 0\n请输入一个整数解</string>
+    <string name="math_answer_hint">请输入答案</string>
+    <string name="math_answer_wrong">答案错误，请重试</string>
+    <string name="cancel">取消</string>
+    <string name="submit">确定</string>
+    <string name="accessibility_service_description">仅在本机识别前台应用，以统计所选应用的使用时长。</string>
+
+    <string name="stats_title">今日统计</string>
+    <string name="used">已使用</string>
+    <string name="daily_limit">每日限制</string>
+    <string name="continuous_limit">连续限制</string>
+    <string name="rest">休息时间</string>
+    <string name="remaining_label">剩余可用</string>
+    <string name="language">语言</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="settings">时间限制设置</string>
+    <string name="split_schedule">上学日和周末分开设置</string>
+    <string name="unified_schedule">统一设置</string>
+    <string name="school_day">上学日</string>
+    <string name="weekend">周末</string>
+    <string name="school_days_heading">上学日（周一至周五）</string>
+    <string name="weekend_heading">周末（周六、周日）</string>
+    <string name="schedule_setting">%1$s · %2$s</string>
+    <string name="active_schedule">%1$s · %2$s – %3$s</string>
+    <string name="auto_start">开机自启</string>
+    <string name="tracked_apps">选择要统计的 App</string>
+    <string name="all_apps">统计全部</string>
+    <string name="app_selection_hint">可观看时段内，默认统计全部亮屏时间。勾选后仅统计所选应用的前台时间。</string>
+    <string name="save">保存</string>
+    <string name="back">返回</string>
+    <plurals name="selected_apps">
+        <item quantity="other">已选 %1$d 个应用</item>
+    </plurals>
+    <string name="usage_permission">请在系统设置中允许使用情况访问，或启用本应用的无障碍服务</string>
+    <string name="overlay_permission">需要悬浮窗权限</string>
+    <string name="overlay_explanation">请允许在其他应用上层显示开灯、休息和限时提醒。</string>
+    <string name="open_settings">去设置</string>
+    <string name="overlay_manual">请在系统设置中手动开启悬浮窗权限</string>
+    <string name="select_all">统计全部（可观看时段内亮屏计时）</string>
+    <string name="saved_all">已设置为统计全部使用时间</string>
+    <plurals name="saved_selected">
+        <item quantity="other">仅统计选中的 %1$d 个应用</item>
+    </plurals>
+</resources>

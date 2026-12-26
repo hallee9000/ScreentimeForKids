@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screentime for Kids</string>
+    <string name="monitoring">Monitoring TV screen time</string>
+    <string name="start_time">Start time</string>
+    <string name="bedtime">Bedtime</string>
+    <string name="daily_limit_title">Daily viewing limit</string>
+    <string name="continuous_limit_title">Continuous viewing limit</string>
+    <string name="rest_duration_title">Break duration</string>
+    <string name="invalid_window">Choose a start time before bedtime on the same day.</string>
+    <string name="window">Viewing hours　%1$s – %2$s</string>
+    <string name="start_monitoring">Start monitoring</string>
+    <string name="before_start">It’s too early to watch TV</string>
+    <string name="bedtime_title">Time for bed</string>
+    <string name="daily_limit_reached">Daily limit reached</string>
+    <string name="daily_usage">You watched %1$s today. See you tomorrow!</string>
+    <string name="paused">Paused · %1$s left today</string>
+    <string name="remaining">%1$s left today</string>
+    <string name="timer_initial" translatable="false">00:00:00</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+
+    <string name="light_title">Turn on the lights before watching</string>
+    <string name="light_hint">Make sure the room is bright enough.</string>
+    <string name="light_confirm">The lights are on</string>
+    <string name="rest_title">Time for a break</string>
+    <string name="rest_done">Break over</string>
+    <string name="resume">Continue watching</string>
+    <string name="unlock_until_start">Solve to unlock until %1$s</string>
+    <string name="early_access">Unlocked until %1$s</string>
+    <string name="unlock_with_math">Solve to unlock for 5 minutes</string>
+    <string name="skip_rest">Solve to skip this break</string>
+    <string name="temporary_access">Temporarily unlocked</string>
+    <string name="question">x² − %1$dx + %2$d = 0\nEnter one integer solution</string>
+    <string name="math_answer_hint">Your answer</string>
+    <string name="math_answer_wrong">Incorrect answer. Try again.</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">OK</string>
+    <string name="accessibility_service_description">Identifies the active app on this device to track time spent in selected apps.</string>
+
+    <string name="stats_title">Today’s screen time</string>
+    <string name="used">Time watched</string>
+    <string name="daily_limit">Daily limit</string>
+    <string name="continuous_limit">Session limit</string>
+    <string name="rest">Break duration</string>
+    <string name="remaining_label">Time left</string>
+    <string name="language">Language</string>
+    <string name="follow_system">Follow system</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_chinese" translatable="false">简体中文</string>
+    <string name="settings">Screen time settings</string>
+    <string name="split_schedule">School days and weekends</string>
+    <string name="unified_schedule">Every day</string>
+    <string name="school_day">School day</string>
+    <string name="weekend">Weekend</string>
+    <string name="school_days_heading">School days (Mon–Fri)</string>
+    <string name="weekend_heading">Weekend (Sat–Sun)</string>
+    <string name="schedule_setting">%1$s · %2$s</string>
+    <string name="active_schedule">%1$s · %2$s – %3$s</string>
+    <string name="auto_start">Start on boot</string>
+    <string name="tracked_apps">Choose apps to track</string>
+    <string name="all_apps">All apps</string>
+    <string name="app_selection_hint">By default, all screen time during viewing hours counts. Select apps to count only the time they are in use.</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <plurals name="selected_apps">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="usage_permission">Allow usage access or enable the Screentime for Kids accessibility service in system settings.</string>
+    <string name="overlay_permission">Allow display over other apps</string>
+    <string name="overlay_explanation">Screentime for Kids needs this permission to show reminders about lights, breaks, and viewing limits.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="overlay_manual">Allow display over other apps in system settings.</string>
+    <string name="select_all">Track all screen time during viewing hours</string>
+    <string name="saved_all">Tracking all screen time</string>
+    <plurals name="saved_selected">
+        <item quantity="one">Tracking only the %1$d selected app</item>
+        <item quantity="other">Tracking only the %1$d selected apps</item>
+    </plurals>
+</resources>

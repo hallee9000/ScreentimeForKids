@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主按钮文字颜色选择器 -->
+    <color name="button_text_normal">#FFFFFF</color>
+    <color name="button_text_focused">#000000</color>
+    
+    <!-- 覆盖层按钮文字颜色选择器 -->
+    <color name="overlay_button_text_normal">#FFFFFF</color>
+    <color name="overlay_button_text_focused">#000000</color>
+    
+    <!-- 主按钮背景颜色选择器 -->
+    <color name="button_bg_normal">#2196F3</color>
+    <color name="button_bg_focused">#FFD700</color>
+    
+    <!-- 覆盖层按钮背景颜色选择器 -->
+    <color name="overlay_button_bg_normal">#FF5722</color>
+    <color name="overlay_button_bg_focused">#FFD700</color>
+</resources>
